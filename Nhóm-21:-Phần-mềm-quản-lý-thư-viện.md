@@ -34,8 +34,6 @@ Yêu cầu:
   - Giao diện cửa sổ JavaFX.
   - Có chức năng quản lý sách, tài liệu.
 
-***
-
 + Thêm, sửa, xóa sách, tài liệu và số lượng.
 
 + Liệt kê thông sách, tài liệu; Số lượng tồn; Người đang mượn, .... - Có chức năng mượn sách, trả sách.
