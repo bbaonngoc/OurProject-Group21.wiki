@@ -48,6 +48,10 @@ Yêu cầu:
 
 ## ****1.1 UML Component Diagram****
 
+## ****1.2 UML Sequence Diagram****
+
+
+
 
 
 
