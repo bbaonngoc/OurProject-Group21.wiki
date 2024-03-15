@@ -24,7 +24,7 @@ Thành viên:
 
       Chữ ký:
 
-### ****Bài tập lớn: Bài 08****
+# ****Bài tập lớn: Bài 08****
 
 Nội dung:
 
@@ -46,7 +46,7 @@ Yêu cầu:
 
 # ****1. Sơ đồ khối yêu cầu****
 
-### ****1.1 UML Component Diagram****
+## ****1.1 UML Component Diagram****
 
 
 
