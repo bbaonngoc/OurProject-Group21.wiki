@@ -44,9 +44,9 @@ Yêu cầu:
 - Khi làm việc với dữ liệu trong bộ nhớ, dữ liệu cần được lưu trữ dưới dạng các Collection tùy chọn như ArrayList, LinkedList, Map, ....
 - Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách tìm hiểu về bài toán quản lý thư viện (tùy chọn).
 
-### ****1. Sơ đồ khối yêu cầu****
+# ****1. Sơ đồ khối yêu cầu****
 
-## ****1.1 UML Component Diagram****
+### ****1.1 UML Component Diagram****
 
 
 
