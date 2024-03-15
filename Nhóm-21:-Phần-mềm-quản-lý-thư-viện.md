@@ -31,8 +31,8 @@ Nội dung:
 Bài tập 3. Xây dựng ứng dụng quản lý thư viện.
 
 Yêu cầu:
-- Giao diện cửa sổ JavaFX.
-- Có chức năng quản lý sách, tài liệu.
+* - Giao diện cửa sổ JavaFX.
+* - Có chức năng quản lý sách, tài liệu.
 
 + Thêm, sửa, xóa sách, tài liệu và số lượng.
 
