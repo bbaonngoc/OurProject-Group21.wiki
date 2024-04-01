@@ -59,7 +59,8 @@ Yêu cầu:
 
 ## 1.2 Sequence Diagram
 
-![](Screenshot 2024-04-01 at 10.22.41)
+![image](https://github.com/bbaonngoc/OurProject-Group21/assets/150327162/55adaa58-b2d7-44d6-9177-79e58af0ab12)
+
 
 
 
