@@ -1,22 +1,28 @@
-# Nhóm 42
+# Nhóm 21
 
 
 Thành viên:
 1. Tạ Vương Bảo Ngọc
 
-   ID: 23010644
+   ID: @bbaonngoc
+
+   MSV: 23010644
 
    Chữ kí:
 
 2. Hoàng Như Quỳnh
+
+   ID: @QuynhSuny
    
-   ID: 23010027
+   MSV: 23010027
    
    Chữ kí:
 
 3. Nguyễn Anh Tuấn
+
+   ID: @ahtuanzn
    
-   ID: 23010723
+   MSV: 23010723
    
    Chữ kí:
 
